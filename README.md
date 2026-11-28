@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-11-25 |
 
-### Daily Coding Challenge (2026-11-28)
-- **Problem:** [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** Array, Dynamic Programming, Greedy
+### Daily Coding Challenge (2026-11-29)
+- **Problem:** [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) (LeetCode Daily)
+- **Difficulty:** `Medium` · **Topics:** Array, Greedy, Sorting, Heap (Priority Queue)
 
-_Last synced: 28 Nov 2026, 03:21 AM IST_
+_Last synced: 29 Nov 2026, 02:27 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
