@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-11-25 |
 
-### Daily Coding Challenge (2026-12-02)
-- **Problem:** [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** Math, Binary Search, Combinatorics, Number Theory
+### Daily Coding Challenge (2026-12-03)
+- **Problem:** [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) (LeetCode Daily)
+- **Difficulty:** `Hard` · **Topics:** Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort
 
-_Last synced: 02 Dec 2026, 02:07 AM IST_
+_Last synced: 03 Dec 2026, 07:24 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
