@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-11-25 |
 
-### Daily Coding Challenge (2026-12-03)
-- **Problem:** [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort
+### Daily Coding Challenge (2026-12-05)
+- **Problem:** [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** Two Pointers, String
 
-_Last synced: 03 Dec 2026, 07:24 AM IST_
+_Last synced: 05 Dec 2026, 03:13 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
