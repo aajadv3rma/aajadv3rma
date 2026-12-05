@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-11-25 |
 
-### Daily Coding Challenge (2026-12-05)
-- **Problem:** [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) (LeetCode Daily)
-- **Difficulty:** `Easy` · **Topics:** Two Pointers, String
+### Daily Coding Challenge (2026-12-06)
+- **Problem:** [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) (LeetCode Daily)
+- **Difficulty:** `Medium` · **Topics:** String, Stack, Simulation
 
-_Last synced: 05 Dec 2026, 03:13 AM IST_
+_Last synced: 06 Dec 2026, 02:37 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
