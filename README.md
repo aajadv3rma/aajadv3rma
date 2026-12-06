@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-11-25 |
 
-### Daily Coding Challenge (2026-12-06)
-- **Problem:** [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** String, Stack, Simulation
+### Daily Coding Challenge (2026-12-07)
+- **Problem:** [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) (LeetCode Daily)
+- **Difficulty:** `Hard` · **Topics:** Array, Depth-First Search, Graph Theory, Eulerian Circuit
 
-_Last synced: 06 Dec 2026, 02:37 AM IST_
+_Last synced: 07 Dec 2026, 02:37 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
