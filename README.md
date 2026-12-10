@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-08 |
 
-### Daily Coding Challenge (2026-12-09)
-- **Problem:** [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** Array, Hash Table, String, String Matching
+### Daily Coding Challenge (2026-12-10)
+- **Problem:** [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) (LeetCode Daily)
+- **Difficulty:** `Medium` · **Topics:** Array, Hash Table, Simulation
 
-_Last synced: 09 Dec 2026, 05:33 AM IST_
+_Last synced: 10 Dec 2026, 11:23 PM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
