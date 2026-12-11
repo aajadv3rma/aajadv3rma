@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-08 |
 
-### Daily Coding Challenge (2026-12-10)
-- **Problem:** [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** Array, Hash Table, Simulation
+### Daily Coding Challenge (2026-12-12)
+- **Problem:** [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) (LeetCode Daily)
+- **Difficulty:** `Medium` · **Topics:** Two Pointers, String
 
-_Last synced: 10 Dec 2026, 11:23 PM IST_
+_Last synced: 12 Dec 2026, 12:45 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
