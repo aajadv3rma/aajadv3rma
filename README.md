@@ -62,11 +62,11 @@ I’m focused on practical software engineering and building web products with c
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
-| [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-08 |
+| [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-13 |
 
-### Daily Coding Challenge (2026-12-12)
-- **Problem:** [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** Two Pointers, String
+### Daily Coding Challenge (2026-12-13)
+- **Problem:** [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** String
 
-_Last synced: 12 Dec 2026, 12:45 AM IST_
+_Last synced: 13 Dec 2026, 10:52 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
