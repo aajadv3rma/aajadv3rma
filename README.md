@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-13 |
 
-### Daily Coding Challenge (2026-12-13)
-- **Problem:** [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) (LeetCode Daily)
-- **Difficulty:** `Easy` · **Topics:** String
+### Daily Coding Challenge (2026-12-15)
+- **Problem:** [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) (LeetCode Daily)
+- **Difficulty:** `Hard` · **Topics:** Array, Dynamic Programming, Matrix
 
-_Last synced: 13 Dec 2026, 10:52 AM IST_
+_Last synced: 15 Dec 2026, 12:14 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
