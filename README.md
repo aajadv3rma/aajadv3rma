@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-13 |
 
-### Daily Coding Challenge (2026-12-15)
-- **Problem:** [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** Array, Dynamic Programming, Matrix
+### Daily Coding Challenge (2026-12-16)
+- **Problem:** [1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) (LeetCode Daily)
+- **Difficulty:** `Medium` · **Topics:** Array, Depth-First Search, Breadth-First Search, Matrix
 
-_Last synced: 15 Dec 2026, 12:14 AM IST_
+_Last synced: 16 Dec 2026, 04:20 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
