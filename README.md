@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-13 |
 
-### Daily Coding Challenge (2026-12-18)
-- **Problem:** [3500. Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** Array, Dynamic Programming, Prefix Sum, Li Chao Tree
+### Daily Coding Challenge (2026-12-20)
+- **Problem:** [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) (LeetCode Daily)
+- **Difficulty:** `Medium` · **Topics:** Array, Stack, Monotonic Stack
 
-_Last synced: 18 Dec 2026, 03:04 PM IST_
+_Last synced: 20 Dec 2026, 11:18 PM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
