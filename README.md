@@ -61,12 +61,10 @@ I’m focused on practical software engineering and building web products with c
 | Project | Description | Stack | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
-| [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
-| [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-13 |
 
-### Daily Coding Challenge (2026-12-21)
+### Daily Coding Challenge (2026-12-22)
 - **Problem:** [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) (LeetCode Daily)
 - **Difficulty:** `Hard` · **Topics:** String, Dynamic Programming
 
-_Last synced: 21 Dec 2026, 04:04 PM IST_
+_Last synced: 22 Dec 2026, 03:14 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
