@@ -64,9 +64,9 @@ I’m focused on practical software engineering and building web products with c
 | [AV-Xiaomi-Roms](https://github.com/aajadv3rma/AV-Xiaomi-Roms) | A Xiaomi Roms Fetcher website  | `JavaScript` | 1 | 2026-11-16 |
 | [av-attendance-tracker](https://github.com/aajadv3rma/av-attendance-tracker) | Active project | `TypeScript` | 0 | 2026-12-13 |
 
-### Daily Coding Challenge (2026-12-20)
-- **Problem:** [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** Array, Stack, Monotonic Stack
+### Daily Coding Challenge (2026-12-21)
+- **Problem:** [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) (LeetCode Daily)
+- **Difficulty:** `Hard` · **Topics:** String, Dynamic Programming
 
-_Last synced: 20 Dec 2026, 11:18 PM IST_
+_Last synced: 21 Dec 2026, 04:04 PM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
