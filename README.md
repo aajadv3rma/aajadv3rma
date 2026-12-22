@@ -62,9 +62,9 @@ I’m focused on practical software engineering and building web products with c
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-22)
-- **Problem:** [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** String, Dynamic Programming
+### Daily Coding Challenge (2026-12-23)
+- **Problem:** [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** Hash Table, String, Greedy, Sorting
 
-_Last synced: 22 Dec 2026, 03:14 AM IST_
+_Last synced: 23 Dec 2026, 01:32 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
