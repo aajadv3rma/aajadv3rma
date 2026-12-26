@@ -62,9 +62,9 @@ I’m focused on practical software engineering and building web products with c
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-24)
-- **Problem:** [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** Hash Table, String, Dynamic Programming
+### Daily Coding Challenge (2026-12-26)
+- **Problem:** [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** Array, Hash Table, Sorting, Simulation
 
-_Last synced: 24 Dec 2026, 01:11 AM IST_
+_Last synced: 26 Dec 2026, 11:31 PM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
