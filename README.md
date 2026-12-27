@@ -62,9 +62,9 @@ I’m focused on practical software engineering and building web products with c
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-26)
-- **Problem:** [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) (LeetCode Daily)
-- **Difficulty:** `Easy` · **Topics:** Array, Hash Table, Sorting, Simulation
+### Daily Coding Challenge (2026-12-27)
+- **Problem:** [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** Math, String, Simulation
 
-_Last synced: 26 Dec 2026, 11:31 PM IST_
+_Last synced: 27 Dec 2026, 11:53 PM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
