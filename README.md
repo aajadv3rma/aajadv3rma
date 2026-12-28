@@ -62,9 +62,9 @@ I’m focused on practical software engineering and building web products with c
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-28)
+### Daily Coding Challenge (2026-12-29)
 - **Problem:** [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) (LeetCode Daily)
 - **Difficulty:** `Medium` · **Topics:** Array, Prefix Sum
 
-_Last synced: 28 Dec 2026, 04:40 PM IST_
+_Last synced: 29 Dec 2026, 05:03 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
