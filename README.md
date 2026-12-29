@@ -62,9 +62,9 @@ I’m focused on practical software engineering and building web products with c
 | :--- | :--- | :--- | :---: | :---: |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-29)
-- **Problem:** [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) (LeetCode Daily)
-- **Difficulty:** `Medium` · **Topics:** Array, Prefix Sum
+### Daily Coding Challenge (2026-12-30)
+- **Problem:** [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) (LeetCode Daily)
+- **Difficulty:** `Hard` · **Topics:** Array, Dynamic Programming, Bit Manipulation, Graph Theory
 
-_Last synced: 29 Dec 2026, 05:03 AM IST_
+_Last synced: 30 Dec 2026, 02:24 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
