@@ -60,11 +60,12 @@ I’m focused on practical software engineering and building web products with c
 
 | Project | Description | Stack | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
+| [av-download-manager](https://github.com/aajadv3rma/av-download-manager) | Fast, modern multi-connection Android download manager built with Kotlin & Jetpack Compose | `Kotlin` | 0 | 2026-12-30 |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-30)
-- **Problem:** [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) (LeetCode Daily)
-- **Difficulty:** `Hard` · **Topics:** Array, Dynamic Programming, Bit Manipulation, Graph Theory
+### Daily Coding Challenge (2026-12-31)
+- **Problem:** [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** Array, Hash Table, String, Counting
 
-_Last synced: 30 Dec 2026, 02:24 AM IST_
+_Last synced: 31 Dec 2026, 01:48 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
