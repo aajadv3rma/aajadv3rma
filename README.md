@@ -60,12 +60,14 @@ I’m focused on practical software engineering and building web products with c
 
 | Project | Description | Stack | Stars | Last Push |
 | :--- | :--- | :--- | :---: | :---: |
-| [av-download-manager](https://github.com/aajadv3rma/av-download-manager) | Fast, modern multi-connection Android download manager built with Kotlin & Jetpack Compose | `Kotlin` | 0 | 2026-12-30 |
+| [av-bandix](https://github.com/aajadv3rma/av-bandix) | Native Jetpack Compose Android console for Qualcomm QMI/QRTR RAT preference, LTE/5G NR band locking, cell locking, and live network monitoring (root, ARM64, GPL-3.0). | `C` | 0 | 2026-12-31 |
+| [av-music](https://github.com/aajadv3rma/av-music) | Free, open-source Android music streaming player with vertical swipe feed, synced LRCLIB lyrics, and Media3 ExoPlayer (GPL-3.0) | `Kotlin` | 0 | 2026-12-31 |
+| [av-download-manager](https://github.com/aajadv3rma/av-download-manager) | Fast, modern multi-connection Android download manager built with Kotlin & Jetpack Compose | `Kotlin` | 0 | 2026-12-31 |
 | [aajadv3rma.github.io](https://github.com/aajadv3rma/aajadv3rma.github.io) | Active project | `CSS` | 0 | 2026-11-17 |
 
-### Daily Coding Challenge (2026-12-31)
-- **Problem:** [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) (LeetCode Daily)
-- **Difficulty:** `Easy` · **Topics:** Array, Hash Table, String, Counting
+### Daily Coding Challenge (2027-01-01)
+- **Problem:** [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) (LeetCode Daily)
+- **Difficulty:** `Easy` · **Topics:** Graph Theory
 
-_Last synced: 31 Dec 2026, 01:48 AM IST_
+_Last synced: 01 Jan 2027, 02:07 AM IST_
 <!-- LIVE-DEV-DASHBOARD:END -->
